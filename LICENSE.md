@@ -1,4 +1,4 @@
-# 
+# vip Plugin for JetBrains IntelliJ IDEA for PC | JetBrains IntelliJ IDEA for Windows - plugin-system and snippets offers the most advanced JetBrains IntelliJ IDEA for PC |
 
 
 
